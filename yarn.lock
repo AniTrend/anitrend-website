@@ -419,14 +419,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eloqnt/extractor@npm:~0.1.1":
-  version: 0.1.1
-  resolution: "@eloqnt/extractor@npm:0.1.1"
+"@eloqnt/extractor@npm:~0.1.2":
+  version: 0.1.2
+  resolution: "@eloqnt/extractor@npm:0.1.2"
   dependencies:
     "@eloqnt/messages": "npm:~0.1.0"
+    "@eloqnt/swc-plugin-extractor": "npm:4.15.3"
     "@swc/core": "npm:~1.16.0"
-    next-intl-swc-plugin-extractor: "npm:4.15.2"
-  checksum: 10c0/9a54e402dd49842c741c230cd5cb5cb8ff4411fa5897b2286944f584c3e1ba2ab9ad543521c5f610294090e3ab0cf7d8d5cf64d505b09956d9920a245d3249e3
+  checksum: 10c0/39f3697cfdd459cebfaf51c55095eb6f0b512d76cfaf0b8eca35f11e69f9e81800be7a39e7bc610b7fb806e45518995ef8a6979489c176ae86f1f7207ddb332d
   languageName: node
   linkType: hard
 
@@ -449,6 +449,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@eloqnt/icu-minify@npm:^4.16.1":
+  version: 4.16.1
+  resolution: "@eloqnt/icu-minify@npm:4.16.1"
+  dependencies:
+    "@formatjs/icu-messageformat-parser": "npm:^3.4.0"
+  checksum: 10c0/2d99d99dc9f6d068beae08c78e10e9bb3f8cde18f6707ffdfed89219e06d32bd488ec8c20965b09a8465a4d8a2a118439a0b9b208d8bbdc470e3ef742e88da80
+  languageName: node
+  linkType: hard
+
 "@eloqnt/messages@npm:~0.1.0":
   version: 0.1.0
   resolution: "@eloqnt/messages@npm:0.1.0"
@@ -464,6 +473,13 @@ __metadata:
   version: 2.2.1
   resolution: "@eloqnt/po-parser@npm:2.2.1"
   checksum: 10c0/9d5cd2dbb3dc5b813cb14799948dcf5438650092be130267458e3f84e5644271b5134a13805ca8fd372719e342107198f937f7b8180f3e4b5648d8c7ebc2eaaa
+  languageName: node
+  linkType: hard
+
+"@eloqnt/swc-plugin-extractor@npm:4.15.3":
+  version: 4.15.3
+  resolution: "@eloqnt/swc-plugin-extractor@npm:4.15.3"
+  checksum: 10c0/3e4451297cab9fedd54223491977ec9830ddfa7d42226eda3bc32b3c68f935d12f8b6d3f4b1ba2b86ac55a011c6a5bfa2e11c1c2b7bda95c44224df502abe900
   languageName: node
   linkType: hard
 
@@ -5810,15 +5826,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"icu-minify@npm:^4.15.4":
-  version: 4.15.4
-  resolution: "icu-minify@npm:4.15.4"
-  dependencies:
-    "@formatjs/icu-messageformat-parser": "npm:^3.4.0"
-  checksum: 10c0/9abf54c11019248afef3544561f2a5df210e3a05f70f0a796bd06e538e4d8220e162b78e86595ce53aaf9e6be17e0c7564b67fd74ead3305e24022b2949bd4b2
-  languageName: node
-  linkType: hard
-
 "idb@npm:7.1.1":
   version: 7.1.1
   resolution: "idb@npm:7.1.1"
@@ -6639,29 +6646,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"next-intl-swc-plugin-extractor@npm:4.15.2":
-  version: 4.15.2
-  resolution: "next-intl-swc-plugin-extractor@npm:4.15.2"
-  checksum: 10c0/436ebb846b8f1be525fa134fb8f73a4a60517c2048d4a3d429c589aba3fcd7348517278661b8623f37d7bdd285fbacbd4940556815b3c946f7481c7723713c91
-  languageName: node
-  linkType: hard
-
 "next-intl@npm:^4.4.0":
-  version: 4.16.4
-  resolution: "next-intl@npm:4.16.4"
+  version: 4.17.1
+  resolution: "next-intl@npm:4.17.1"
   dependencies:
     "@eloqnt/config": "npm:~0.1.2"
-    "@eloqnt/extractor": "npm:~0.1.1"
+    "@eloqnt/extractor": "npm:~0.1.2"
     "@eloqnt/format-json": "npm:~0.1.2"
     "@eloqnt/format-po": "npm:~0.1.3"
+    "@eloqnt/icu-minify": "npm:^4.16.1"
     "@eloqnt/messages": "npm:~0.1.0"
+    "@eloqnt/swc-plugin-extractor": "npm:4.15.3"
     "@formatjs/intl-localematcher": "npm:^0.10.1"
     "@parcel/watcher": "npm:^2.6.0"
     "@swc/core": "npm:~1.16.0"
-    icu-minify: "npm:^4.15.4"
     negotiator: "npm:^1.0.0"
-    next-intl-swc-plugin-extractor: "npm:4.15.2"
-    use-intl: "npm:^4.15.2"
+    use-intl: "npm:^4.16.1"
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     next: ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
@@ -6669,7 +6669,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/811eaf20b568f36e4dfaddf6f2320dd12e42b256174b16d2788cd55e5f8c4fd342ea50b7ea63bcdf8e465462d1ba4fda83b12444c4d65ceda38de98cb91d5e0f
+  checksum: 10c0/27eb3d89c8c4fc88a9e0a8e16684ab728debe3db12cf359c8f1b93f9559150ba5fd65c90457020aaa38cc02befe62b9d836785ea59f25b2ef7ce104b7e77f873
   languageName: node
   linkType: hard
 
@@ -8581,13 +8581,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"use-intl@npm:^4.15.2":
-  version: 4.15.2
-  resolution: "use-intl@npm:4.15.2"
+"use-intl@npm:^4.16.1":
+  version: 4.16.1
+  resolution: "use-intl@npm:4.16.1"
   dependencies:
+    "@eloqnt/icu-minify": "npm:^4.16.1"
     "@formatjs/fast-memoize": "npm:^3.1.0"
     "@schummar/icu-type-parser": "npm:1.21.5"
-    icu-minify: "npm:^4.15.4"
     intl-messageformat: "npm:^11.1.0 || ^12.0.0"
   peerDependencies:
     "@types/react": ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -8595,7 +8595,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/bfdff192eb868825121647d0dd00ba48af9527fea3c3202392f5d3a5047b6f3310a9b31b980f266a7a0fb3dcc3058c798b52865b8e89be9cb56ef5a25012eec4
+  checksum: 10c0/cb030fdc41e62229a042011be6fca8c6ca194b3ddc607d5c7c6cdbfb343bf0b48472d126fcb763a7909efbcaec74992dd29b4c6c0088ca615120179983e3b880
   languageName: node
   linkType: hard
 
