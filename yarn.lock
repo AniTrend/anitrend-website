@@ -6647,8 +6647,8 @@ __metadata:
   linkType: hard
 
 "next-intl@npm:^4.4.0":
-  version: 4.17.1
-  resolution: "next-intl@npm:4.17.1"
+  version: 4.17.2
+  resolution: "next-intl@npm:4.17.2"
   dependencies:
     "@eloqnt/config": "npm:~0.1.2"
     "@eloqnt/extractor": "npm:~0.1.2"
@@ -6661,7 +6661,7 @@ __metadata:
     "@parcel/watcher": "npm:^2.6.0"
     "@swc/core": "npm:~1.16.0"
     negotiator: "npm:^1.0.0"
-    use-intl: "npm:^4.16.1"
+    use-intl: "npm:^4.16.2"
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     next: ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
@@ -6669,7 +6669,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/27eb3d89c8c4fc88a9e0a8e16684ab728debe3db12cf359c8f1b93f9559150ba5fd65c90457020aaa38cc02befe62b9d836785ea59f25b2ef7ce104b7e77f873
+  checksum: 10c0/51061e0afe2107cb5c9357e9de177ce313e12e0f3eca892f0de39bb18bf47989353bb0382cfed88735a6afd5ea51ddd4b5e6b5a210e5d8c2348e4ddae4647a99
   languageName: node
   linkType: hard
 
@@ -8585,9 +8585,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"use-intl@npm:^4.16.1":
-  version: 4.16.1
-  resolution: "use-intl@npm:4.16.1"
+"use-intl@npm:^4.16.2":
+  version: 4.16.2
+  resolution: "use-intl@npm:4.16.2"
   dependencies:
     "@eloqnt/icu-minify": "npm:^4.16.1"
     "@formatjs/fast-memoize": "npm:^3.1.0"
@@ -8599,7 +8599,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/cb030fdc41e62229a042011be6fca8c6ca194b3ddc607d5c7c6cdbfb343bf0b48472d126fcb763a7909efbcaec74992dd29b4c6c0088ca615120179983e3b880
+  checksum: 10c0/05d23f68405b9d199bcb4f1712faebe9e3c9a64a9e5b2c0fb26290072e13db5e13a96f0d4d98f28951d06a3b444b7d4ccf629ecb3c761bcdc59505e58f494368
   languageName: node
   linkType: hard
 
