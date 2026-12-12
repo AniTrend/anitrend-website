@@ -7926,9 +7926,9 @@ __metadata:
   linkType: hard
 
 "simple-icons@npm:^16.0.0":
-  version: 16.28.0
-  resolution: "simple-icons@npm:16.28.0"
-  checksum: 10c0/9e41ed287570e232959a44027c1d9033195adc6ac8b437c9fab78dfd12dd912bd2bfbdb768d814a990a7835534db0318cea9aad55fdeee97339069adb5ee121c
+  version: 16.40.0
+  resolution: "simple-icons@npm:16.40.0"
+  checksum: 10c0/00c27a816508da9f5f92a2c044d9c4c2e82bb4cf7ad2c2de276194cfbc7be67df0680a03db8cd122b421aad7389d56875d63e5e33412afda32556cdcdd45116d
   languageName: node
   linkType: hard
 
