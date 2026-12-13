@@ -7307,10 +7307,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"re2js@npm:2.10.0":
-  version: 2.10.0
-  resolution: "re2js@npm:2.10.0"
-  checksum: 10c0/8e2be62abc851ba18cbb71f5cd45e79a5efd9b92991e8c9801d3520b2c98e5c597a04765fa857ce225520eaa60b0c555fcfb00ec07459a0dbbe5e8524b947121
+"re2js@npm:2.11.0":
+  version: 2.11.0
+  resolution: "re2js@npm:2.11.0"
+  checksum: 10c0/02b07ac9bc73559be825e04fb6eaed833a517f86bd083b04dc7551d6fff0c8b94ab04f6b402aac685859aa08af8a145a8916589d79885f71927caebbb76c3b83
   languageName: node
   linkType: hard
 
