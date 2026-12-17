@@ -6599,8 +6599,8 @@ __metadata:
   linkType: hard
 
 "next-intl@npm:^4.4.0":
-  version: 4.17.2
-  resolution: "next-intl@npm:4.17.2"
+  version: 4.17.3
+  resolution: "next-intl@npm:4.17.3"
   dependencies:
     "@eloqnt/config": "npm:~0.1.2"
     "@eloqnt/extractor": "npm:~0.1.2"
@@ -6621,7 +6621,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/51061e0afe2107cb5c9357e9de177ce313e12e0f3eca892f0de39bb18bf47989353bb0382cfed88735a6afd5ea51ddd4b5e6b5a210e5d8c2348e4ddae4647a99
+  checksum: 10c0/98c0688f10c173e3a262c73f8c54882037d1a4c609d54919f57b5ea51a7b9cf46b1ad36d1dd94fea91bc6b3cdb4aab1b54bc6fadd3a8c9bb823e37c0a850eebc
   languageName: node
   linkType: hard
 
