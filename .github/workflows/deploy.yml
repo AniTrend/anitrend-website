@@ -65,7 +65,7 @@ jobs:
       - name: Resolve version from Release Drafter
         if: github.ref == 'refs/heads/main'
         id: release-drafter
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter-config.yml
           commitish: main
