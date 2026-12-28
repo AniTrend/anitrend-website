@@ -1336,8 +1336,8 @@ __metadata:
   linkType: hard
 
 "@hookform/resolvers@npm:^7.0.0":
-  version: 7.0.29
-  resolution: "@hookform/resolvers@npm:7.0.29"
+  version: 7.0.34
+  resolution: "@hookform/resolvers@npm:7.0.34"
   dependencies:
     "@standard-schema/utils": "npm:^0.3.0"
   peerDependencies:
@@ -1412,7 +1412,7 @@ __metadata:
       optional: true
     zod:
       optional: true
-  checksum: 10c0/06c4050146041397e0f00dc0363ddaed7c73136cdf1eb534fc63449b73883eb598f16c88e6bef11c9d17dfbf32392be99387d501269d1ea34eaae22b9e35b1a9
+  checksum: 10c0/ffc2be4134a2fe3f655afa1bf18eadfd0a4db863b97c1037e9a776eb7fc04ffe06cfa4777a2d28be972c797ecb892a80e36e1edabbce61a99a0d7f5a196dfbdb
   languageName: node
   linkType: hard
 
