@@ -64,7 +64,7 @@ autolabeler:
   - label: ':rewind: revert'
     branch:
       - '/revert\/.+/'
-change-template: '- $TITLE by @$AUTHOR in #$NUMBER'
+change-template: '- $CHANGE_TITLE by $CHANGE_AUTHORS in $CHANGE_REFERENCE'
 change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
 version-resolver:
   major:
